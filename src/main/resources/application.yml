@@ -1,0 +1,33 @@
+spring:
+  application:
+    name: ms-amz-analysis
+  
+  datasource:
+    url: jdbc:postgresql://localhost:5432/amz
+    username: admin
+    password: 123456
+    driver-class-name: org.postgresql.Driver
+    
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    show-sql: true
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+        format_sql: true
+    
+  flyway:
+    enabled: true
+    locations: classpath:db/migration
+    baseline-on-migrate: true
+    
+server:
+  port: 8080
+  
+logging:
+  level:
+    com.example.msamzanalysis: DEBUG
+    org.springframework.web: DEBUG
+    org.hibernate.SQL: DEBUG
+    org.hibernate.type.descriptor.sql.BasicBinder: TRACE
