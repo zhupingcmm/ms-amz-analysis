@@ -1,4 +1,4 @@
-package com.example.msamzanalysis.csv.config;
+package com.mf.msamzanalysis.csv.config;
 
 /**
  * CSV解析配置类

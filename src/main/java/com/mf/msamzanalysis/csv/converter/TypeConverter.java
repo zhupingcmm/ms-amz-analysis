@@ -1,6 +1,6 @@
-package com.example.msamzanalysis.csv.converter;
+package com.mf.msamzanalysis.csv.converter;
 
-import com.example.msamzanalysis.csv.exception.CsvParseException;
+import com.mf.msamzanalysis.csv.exception.CsvParseException;
 
 import java.math.BigDecimal;
 import java.time.LocalDate;

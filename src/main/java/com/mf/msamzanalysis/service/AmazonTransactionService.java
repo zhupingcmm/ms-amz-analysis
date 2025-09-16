@@ -1,6 +1,6 @@
-package com.example.msamzanalysis.service;
+package com.mf.msamzanalysis.service;
 
-import com.example.msamzanalysis.entity.AmazonTransactionDO;
+import com.mf.msamzanalysis.entity.AmazonTransactionDO;
 
 import java.util.List;
 

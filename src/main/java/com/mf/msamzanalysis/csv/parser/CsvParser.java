@@ -1,8 +1,8 @@
-package com.example.msamzanalysis.csv.parser;
+package com.mf.msamzanalysis.csv.parser;
 
-import com.example.msamzanalysis.csv.config.CsvConfig;
-import com.example.msamzanalysis.csv.exception.CsvParseException;
-import com.example.msamzanalysis.csv.model.CsvParseResult;
+import com.mf.msamzanalysis.csv.config.CsvConfig;
+import com.mf.msamzanalysis.csv.exception.CsvParseException;
+import com.mf.msamzanalysis.csv.model.CsvParseResult;
 
 import java.io.InputStream;
 import java.io.Reader;

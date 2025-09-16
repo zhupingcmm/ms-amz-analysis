@@ -1,11 +1,11 @@
-package com.example.msamzanalysis.controller;
+package com.mf.msamzanalysis.controller;
 
-import com.example.msamzanalysis.csv.config.CsvConfig;
-import com.example.msamzanalysis.csv.exception.CsvParseException;
-import com.example.msamzanalysis.csv.model.CsvParseResult;
-import com.example.msamzanalysis.csv.parser.CsvParser;
-import com.example.msamzanalysis.entity.AmazonTransactionDO;
-import com.example.msamzanalysis.service.AmazonTransactionService;
+import com.mf.msamzanalysis.csv.config.CsvConfig;
+import com.mf.msamzanalysis.csv.exception.CsvParseException;
+import com.mf.msamzanalysis.csv.model.CsvParseResult;
+import com.mf.msamzanalysis.csv.parser.CsvParser;
+import com.mf.msamzanalysis.entity.AmazonTransactionDO;
+import com.mf.msamzanalysis.service.AmazonTransactionService;
 import com.fasterxml.jackson.core.JsonProcessingException;
 import com.fasterxml.jackson.databind.ObjectMapper;
 import com.fasterxml.jackson.datatype.jsr310.JavaTimeModule;

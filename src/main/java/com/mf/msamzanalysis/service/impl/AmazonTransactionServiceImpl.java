@@ -1,8 +1,8 @@
-package com.example.msamzanalysis.service.impl;
+package com.mf.msamzanalysis.service.impl;
 
-import com.example.msamzanalysis.entity.AmazonTransactionDO;
-import com.example.msamzanalysis.repository.AmazonTransactionRepository;
-import com.example.msamzanalysis.service.AmazonTransactionService;
+import com.mf.msamzanalysis.entity.AmazonTransactionDO;
+import com.mf.msamzanalysis.repository.AmazonTransactionRepository;
+import com.mf.msamzanalysis.service.AmazonTransactionService;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.springframework.beans.factory.annotation.Autowired;

@@ -1,14 +1,13 @@
-package com.example.msamzanalysis.csv;
+package com.mf.msamzanalysis.csv;
 
-import com.example.msamzanalysis.csv.config.CsvConfig;
-import com.example.msamzanalysis.csv.parser.CsvParser;
-import com.example.msamzanalysis.csv.parser.DefaultCsvParser;
+import com.mf.msamzanalysis.csv.config.CsvConfig;
+import com.mf.msamzanalysis.csv.parser.CsvParser;
+import com.mf.msamzanalysis.csv.parser.DefaultCsvParser;
 import com.example.msamzanalysis.csv.result.CsvParseResult;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.BeforeEach;
 
 import java.io.StringReader;
-import java.util.List;
 import java.util.Map;
 
 import static org.junit.jupiter.api.Assertions.*;

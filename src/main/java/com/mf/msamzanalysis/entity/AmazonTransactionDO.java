@@ -1,6 +1,6 @@
-package com.example.msamzanalysis.entity;
+package com.mf.msamzanalysis.entity;
 
-import com.example.msamzanalysis.csv.annotation.CsvField;
+import com.mf.msamzanalysis.csv.annotation.CsvField;
 import com.fasterxml.jackson.annotation.JsonFormat;
 import jakarta.persistence.*;
 import org.hibernate.annotations.CreationTimestamp;

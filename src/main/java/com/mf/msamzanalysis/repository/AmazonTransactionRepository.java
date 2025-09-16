@@ -1,6 +1,6 @@
-package com.example.msamzanalysis.repository;
+package com.mf.msamzanalysis.repository;
 
-import com.example.msamzanalysis.entity.AmazonTransactionDO;
+import com.mf.msamzanalysis.entity.AmazonTransactionDO;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.data.jpa.repository.Query;
 import org.springframework.data.repository.query.Param;

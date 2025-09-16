@@ -1,4 +1,4 @@
-package com.example.msamzanalysis.csv.annotation;
+package com.mf.msamzanalysis.csv.annotation;
 
 import java.lang.annotation.ElementType;
 import java.lang.annotation.Retention;

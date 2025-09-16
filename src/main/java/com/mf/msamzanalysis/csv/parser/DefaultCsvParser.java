@@ -1,10 +1,10 @@
-package com.example.msamzanalysis.csv.parser;
+package com.mf.msamzanalysis.csv.parser;
 
-import com.example.msamzanalysis.csv.annotation.CsvField;
-import com.example.msamzanalysis.csv.config.CsvConfig;
-import com.example.msamzanalysis.csv.converter.TypeConverter;
-import com.example.msamzanalysis.csv.exception.CsvParseException;
-import com.example.msamzanalysis.csv.model.CsvParseResult;
+import com.mf.msamzanalysis.csv.annotation.CsvField;
+import com.mf.msamzanalysis.csv.config.CsvConfig;
+import com.mf.msamzanalysis.csv.converter.TypeConverter;
+import com.mf.msamzanalysis.csv.exception.CsvParseException;
+import com.mf.msamzanalysis.csv.model.CsvParseResult;
 import org.springframework.stereotype.Component;
 
 import java.io.*;

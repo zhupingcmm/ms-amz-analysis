@@ -1,4 +1,4 @@
-package com.example.msamzanalysis.csv.model;
+package com.mf.msamzanalysis.csv.model;
 
 import java.util.List;
 import java.util.Map;
